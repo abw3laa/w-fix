@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+/build/
+*/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local WhatsApp payloads: keep proprietary APKs out of Git history.
+artifacts/whatsapp/*.apk
+app/src/main/assets/payload/*.apk
+
+# Local backup files
+*.ab
+*.key
+*.pub
